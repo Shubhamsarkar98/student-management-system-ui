@@ -1,0 +1,1 @@
+export default function Results(){return <h3>Results</h3>}
